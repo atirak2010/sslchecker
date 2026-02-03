@@ -1,0 +1,102 @@
+# Sprint Status - SSL Certificate Checker
+# generated: 2026-02-03
+# project: SSL Certificate Checker
+# project_key: SSLCHECK
+# tracking_system: file-system
+# story_location: _bmad-output/implementation-artifacts
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created, ready for development
+#   - in-progress: Developer actively working on implementation
+#   - review: Implementation complete, ready for review
+#   - done: Story completed
+#
+# Sprint Status:
+#   - planning: Sprint being planned
+#   - active: Sprint in progress
+#   - completed: Sprint finished
+
+generated: 2026-02-03
+project: SSL Certificate Checker
+project_key: SSLCHECK
+tracking_system: file-system
+story_location: _bmad-output/implementation-artifacts
+
+# ===================
+# CURRENT SPRINT
+# ===================
+current_sprint:
+  number: 1
+  name: "Core End-to-End"
+  goal: "Single URL check working end-to-end with dark UI + grading"
+  status: active
+  stories:
+    - a1-url-normalize-validate
+    - a2-ssrf-guard
+    - a3-tls-fetch-parse-cert
+    - a4-days-left-grade-reasons
+    - c1-single-check-page
+  definition_of_done:
+    - "API returns schema with reasons"
+    - "UI shows grade badge + days left + key fields"
+    - "Timeouts/concurrency enforced"
+    - "Basic tests for evaluator"
+
+# ===================
+# DEVELOPMENT STATUS
+# ===================
+development_status:
+  # Epic A: Core SSL Engine
+  epic-a: in-progress
+  a1-url-normalize-validate: done          # Sprint 1
+  a2-ssrf-guard: done                     # Sprint 1
+  a3-tls-fetch-parse-cert: done           # Sprint 1
+  a4-days-left-grade-reasons: done        # Sprint 1
+  epic-a-retrospective: optional
+
+  # Epic B: Trust Signals
+  epic-b: backlog
+  b1-hostname-match: backlog
+  b2-weak-crypto-checks: backlog
+  b3-revocation-check: backlog
+  epic-b-retrospective: optional
+
+  # Epic C: UI (Dark Modern)
+  epic-c: in-progress
+  c1-single-check-page: ready-for-dev     # Sprint 1
+  c2-batch-check-page: backlog
+  c3-export-json-csv: backlog
+  epic-c-retrospective: optional
+
+  # Epic D: Hardening & DX
+  epic-d: backlog
+  d1-rate-limit-caching: backlog
+  d2-error-taxonomy: backlog
+  d3-unit-tests: backlog
+  epic-d-retrospective: optional
+
+# ===================
+# PRIORITY ORDER
+# ===================
+priority_order:
+  - a1-url-normalize-validate
+  - a2-ssrf-guard
+  - a3-tls-fetch-parse-cert
+  - a4-days-left-grade-reasons
+  - c1-single-check-page
+  - c2-batch-check-page
+  - c3-export-json-csv
+  - b1-hostname-match
+  - b2-weak-crypto-checks
+  - d1-rate-limit-caching
+  - b3-revocation-check
+  - d2-error-taxonomy
+  - d3-unit-tests
